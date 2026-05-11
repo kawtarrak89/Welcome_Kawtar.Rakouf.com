@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kawtar Rakouf - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <h2 class="logo">Kawtar Rakouf</h2>
+            <div class="nav-links" id="navLinks">
+                <a href="#about">À propos</a>
+                <a href="#experience">Expérience</a>
+                <a href="#projects">Projets</a>
+                <a href="#skills">Compétences</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Menu">☰</button>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="profile-img-wrapper">
+            <div class="profile-initials">KR</div>
+        </div>
+        <h1>Bonjour, je suis <span>Kawtar Rakouf</span></h1>
+        <p class="subtitle">Junior Digital Marketer &amp; Content Creator</p>
+        <button onclick="document.getElementById('projects').scrollIntoView({ behavior: 'smooth' })">
+            Découvrir mes projets
+        </button>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <h2>À propos de moi</h2>
+        <p>
+            Sérieuse, dynamique et créative, je suis Junior Digital Marketer passionnée par le contenu et les stratégies digitales.
+            J'aime créer des histoires authentiques et aider les marques à se connecter émotionnellement avec leur audience.
+        </p>
+    </section>
+
+    <!-- Experience -->
+    <section class="experience" id="experience">
+        <h2>Expérience Professionnelle</h2>
+        <div class="exp-grid">
+            <div class="exp-card">
+                <h3>Agent de contrôle IPC</h3>
+                <p><strong>GALINICA</strong> — 6 mois (2023)</p>
+            </div>
+            <div class="exp-card">
+                <h3>Stage Service Production</h3>
+                <p><strong>AXA ASSURANCE</strong> — 1 mois (2024)</p>
+            </div>
+            <div class="exp-card">
+                <h3>Stage Achats &amp; Affaires Générales</h3>
+                <p><strong>MOROCCO FOODEX</strong> — 3 mois (2024)</p>
+            </div>
+            <div class="exp-card">
+                <h3>Stage Gestion des Sinistres</h3>
+                <p><strong>WAFA ASSURANCE</strong> — 3 mois (2025)</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="projects" id="projects">
+        <h2>Mes Projets</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <div class="project-icon">🌴</div>
+                <h3>Personal Branding - Kawtar Rakouf</h3>
+                <p>Création complète de mon identité visuelle et stratégie de personal branding (2025)</p>
+                <a href="https://www.canva.com/design/DAHCJOO6Ue4/u0Tk_LX90oyEnJB4f_12mQ/edit" target="_blank" rel="noopener noreferrer" class="btn-project">Voir le projet</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">📊</div>
+                <h3>Stratégie Marketing Digital - Agence Explore</h3>
+                <p>Projet de fin de formation - Marketing Digital (Wings Tech - 2025)</p>
+                <a href="https://www.canva.com/design/DAHJMVFT1n0/ikBMQw53DOo_HxPUKhbyig/edit" target="_blank" rel="noopener noreferrer" class="btn-project">Voir le projet</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="skills" id="skills">
+        <h2>Compétences</h2>
+        <div class="skills-grid">
+            <div class="skill-card">Marketing Digital</div>
+            <div class="skill-card">Gestion des Réseaux Sociaux</div>
+            <div class="skill-card">Content Creation &amp; Strategy</div>
+            <div class="skill-card">Personal Branding</div>
+            <div class="skill-card">Email Marketing</div>
+            <div class="skill-card">Canva &amp; Design Graphique</div>
+            <div class="skill-card">Communication &amp; Storytelling</div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <h2>Contactez-moi</h2>
+        <div class="contact-grid">
+            <div class="contact-card">
+                <h3><i class="fas fa-phone"></i> Téléphone</h3>
+                <a href="tel:0631544942">06 31 54 49 42</a>
+            </div>
+            <div class="contact-card">
+                <h3><i class="fas fa-envelope"></i> Email</h3>
+                <a href="mailto:kawtarbsk894@gmail.com">kawtarbsk894@gmail.com</a>
+            </div>
+            <div class="contact-card">
+                <h3><i class="fab fa-linkedin"></i> LinkedIn</h3>
+                <a href="https://www.linkedin.com/in/Kawtar-Rakouf/" target="_blank" rel="noopener noreferrer">Kawtar Rakouf</a>
+            </div>
+            <div class="contact-card">
+                <h3><i class="fab fa-instagram"></i> Instagram</h3>
+                <a href="https://www.instagram.com/kawtarraak/" target="_blank" rel="noopener noreferrer">@kawtarraak</a>
+            </div>
+        </div>
+        <p class="address"><strong>Adresse :</strong> Bouskoura, Casablanca</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Kawtar Rakouf — Tous droits réservés</p>
+    </footer>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            hamburger.textContent = navLinks.classList.contains('active') ? '✕' : '☰';
+        });
+
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                hamburger.textContent = '☰';
+            });
+        });
+    </script>
+</body>
+</html>
